@@ -79,6 +79,9 @@ LANGUAGE ~Francais~	~French~
 	~Derats_Combino/Languages/French/pxkcombi.tra~
 LANGUAGE ~English~ ~English~
 	~Derats_Combino/Languages/English/pxkcombi.tra~
+LANGUAGE ~Simplified Chinese~
+~schinese~
+~Derats_Combino/Languages/schinese/pxkcombi.tra~
 	
 BEGIN @0 DESIGNATED 0 LABEL PX_Combino
 REQUIRE_PREDICATE GAME_IS ~BG2EE EET~ @24
